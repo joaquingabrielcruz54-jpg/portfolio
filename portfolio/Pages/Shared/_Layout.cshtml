@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Deep-sea particle + silhouette canvas -->
+    <canvas id="abyss-canvas" aria-hidden="true"></canvas>
+
+    <!-- Subtle descent current overlay -->
+    <div id="descent-vignette" class="descent-vignette" aria-hidden="true"></div>
+
+    <!-- Top Krillion HUD -->
+    <header class="krillion-hud" id="site-navbar">
+        <div class="hud-inner">
+            <a href="#top" class="hud-box hud-box--depth" data-descend-target="#top" title="Surface">
+                <span class="hud-kicker">DEPTH</span>
+                <span id="hud-depth-value" class="hud-val hud-val--cyan">0m</span>
+            </a>
+
+            <div class="hud-center">
+                <div class="hud-squares" aria-hidden="true">
+                    <span class="hud-sq is-active" data-zone="0"></span>
+                    <span class="hud-sq" data-zone="1"></span>
+                    <span class="hud-sq" data-zone="2"></span>
+                    <span class="hud-sq" data-zone="3"></span>
+                </div>
+                <span id="hud-zone-label" class="hud-stage-label">ZONE 1 OF 4</span>
+                <nav class="hud-links" aria-label="Primary navigation">
+                    <a href="#top" data-descend-target="#top">surface</a>
+                    <a href="#about" data-descend-target="#about">about</a>
+                    <a href="#projects" data-descend-target="#projects">systems</a>
+                    <a href="#contact" data-descend-target="#contact">github</a>
+                </nav>
+            </div>
+
+            <div class="hud-right">
+                <a href="https://github.com/joaquingabrielcruz54-jpg" target="_blank" rel="noopener noreferrer" class="hud-box hud-box--score" title="GitHub Profile">
+                    <span class="hud-kicker">REPOS</span>
+                    <span class="hud-val hud-val--red">05</span>
+                </a>
+
+                <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-drawer" class="mobile-drawer" hidden>
+            <a href="#top" data-descend-target="#top">0m &middot; Surface</a>
+            <a href="#about" data-descend-target="#about">300m &middot; About Me</a>
+            <a href="#projects" data-descend-target="#projects">600m &middot; Featured Systems</a>
+            <a href="#contact" data-descend-target="#contact">950m &middot; GitHub &amp; Contact</a>
+        </div>
+    </header>
+
+    <!-- Right-edge Depth Scale -->
+    <aside class="depth-ruler" aria-hidden="true">
+        <div class="depth-ruler-track">
+            <span class="ruler-tick" style="top: 6%;"><span>0m</span></span>
+            <span class="ruler-tick" style="top: 34%;"><span>300m</span></span>
+            <span class="ruler-tick" style="top: 63%;"><span>600m</span></span>
+            <span class="ruler-tick" style="top: 91%;"><span>950m</span></span>
+            <div id="ruler-you-marker" class="ruler-you" style="top: 6%;">
+                <span>YOU</span>
+            </div>
+        </div>
+    </aside>
+
+    <main id="top" class="abyss-main">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>Joaquin Gabriel P. Cruz &middot; BSIT 2A</span>
+            <a href="https://github.com/joaquingabrielcruz54-jpg" target="_blank" rel="noopener noreferrer">
+                github.com/joaquingabrielcruz54-jpg &nearr;
+            </a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

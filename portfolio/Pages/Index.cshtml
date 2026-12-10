@@ -1,0 +1,261 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = $"{Model.FullName} — {Model.RoleTitle}";
+}
+
+<!-- SECTION 1: SURFACE (HERO) -->
+<section class="depth-section hero-section" data-zone-index="0">
+    <div class="container hero-layout">
+        <div class="hero-copy dive-reveal is-in">
+            <p class="hero-kicker">Hi I’m</p>
+            <h1 class="hero-name">@Model.FullName</h1>
+            <p class="hero-role">
+                <span class="role-red">@Model.RoleTitle</span>
+                <span class="role-sep">&middot;</span>
+                <span class="role-sub">sink 0m</span>
+            </p>
+            <p class="hero-bio">@Model.HeroBio</p>
+
+            <div class="hero-cta-row">
+                <a href="#about" class="descend-btn" data-descend-target="#about">
+                    <span>DESCEND</span>
+                    <span class="descend-tri">&#9660;</span>
+                </a>
+                <a href="@Model.GitHubProfileUrl" target="_blank" rel="noopener noreferrer" class="quiet-link">
+                    github.com/joaquingabrielcruz54-jpg &nearr;
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual dive-reveal is-in">
+            <div class="krill-float" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M30 14C24 11 18 14 16 20C14 26 17 32 23 34L27 39M16 20L9 17M16 23L8 24M18 28L11 31M30 14L37 9M30 14L39 15" stroke="#E84A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="28.5" cy="16" r="1.6" fill="#E84A5F" />
+                </svg>
+            </div>
+
+            <div class="portrait-frame">
+                <svg class="portrait-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="60" cy="45" r="20" stroke="#5CE1E6" stroke-width="2.2" stroke-opacity="0.85" />
+                    <path d="M25 101C25 81.67 40.67 66 60 66C79.33 66 95 81.67 95 101" stroke="#5CE1E6" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round" />
+                </svg>
+                <span class="portrait-caption">[Insert Profile Photo]</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 2: 300m TWILIGHT ZONE (ABOUT ME & TECHNICAL STACK) -->
+<section id="about" class="depth-section about-section" data-zone-index="1">
+    <div class="container">
+        <div class="zone-intro dive-reveal">
+            <span class="depth-marker">300m &middot; TWILIGHT ZONE</span>
+            <h2 class="section-heading">About Me</h2>
+        </div>
+
+        <div class="about-columns">
+            <div class="about-left">
+                <div class="abyss-block dive-reveal">
+                    <div class="label-row">
+                        <span class="label-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                            </svg>
+                        </span>
+                        <h3 class="block-title">Background &amp; Education</h3>
+                    </div>
+                    <p class="body-copy">@Model.BackgroundEducation</p>
+                </div>
+
+                <div class="abyss-block dive-reveal">
+                    <div class="label-row">
+                        <span class="label-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>
+                        </span>
+                        <h3 class="block-title">Technical Focus &amp; Goals</h3>
+                    </div>
+                    <p class="body-copy">@Model.TechnicalFocusGoals</p>
+                </div>
+            </div>
+
+            <div class="about-right dive-reveal">
+                <div class="abyss-panel">
+                    <div class="label-row">
+                        <span class="label-icon label-icon--red" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="4" width="16" height="16" rx="2" />
+                                <rect x="9" y="9" width="6" height="6" />
+                                <path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2" />
+                            </svg>
+                        </span>
+                        <h3 class="block-title block-title--upper">TECHNICAL STACK</h3>
+                    </div>
+
+                    <p class="body-copy">@Model.TechnicalStackOverview</p>
+
+                    <div class="panel-action">
+                        <a href="#projects" class="descend-btn" data-descend-target="#projects">
+                            <span>DESCEND</span>
+                            <span class="descend-tri">&#9660;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: 600m MIDNIGHT ZONE (FEATURED SYSTEMS & ARCHITECTURE) -->
+<section id="projects" class="depth-section projects-section" data-zone-index="2">
+    <div class="container">
+        <div class="specimen-header dive-reveal">
+            <div class="squid-mark" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 6C19.5 12.5 18.5 19 20.5 24H27.5C29.5 19 28.5 12.5 24 6Z" fill="rgba(232,74,95,0.22)" stroke="#E84A5F" stroke-width="1.8" />
+                    <path d="M20.5 24L16 40M22.5 24L21 42M25.5 24L27 42M27.5 24L32 40M19 24L13 33M29 24L35 33" stroke="#E84A5F" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+            </div>
+            <p class="specimen-label">SYSTEMS LOG</p>
+            <h2 class="section-heading">Featured Systems &amp; Architecture</h2>
+            <p class="section-subtitle">@Model.ProjectsSubtitle</p>
+        </div>
+
+        <div class="systems-grid">
+            @foreach (var project in Model.FeaturedProjects)
+            {
+                <article class="system-item dive-reveal">
+                    <div>
+                        <div class="system-meta">
+                            <span class="system-tier">@project.TierBadge</span>
+                            <span class="system-sink">&middot; @project.DepthTag</span>
+                        </div>
+
+                        <div class="label-row">
+                            <span class="label-icon" aria-hidden="true">
+                                @switch (project.IconKey)
+                                {
+                                    case "layers":
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                            <polyline points="2 17 12 22 22 17" />
+                                            <polyline points="2 12 12 17 22 12" />
+                                        </svg>
+                                        break;
+                                    case "compass":
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                                        </svg>
+                                        break;
+                                    case "route":
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="6" cy="19" r="3" />
+                                            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+                                            <circle cx="18" cy="5" r="3" />
+                                        </svg>
+                                        break;
+                                    case "zap":
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                        </svg>
+                                        break;
+                                    default:
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                                        </svg>
+                                        break;
+                                }
+                            </span>
+                            <h3 class="system-title">@project.PillTitle</h3>
+                        </div>
+
+                        <p class="system-sub">@project.SubHeading</p>
+                        <p class="body-copy">@project.Description</p>
+                    </div>
+
+                    @if (!string.IsNullOrEmpty(project.RepoUrl))
+                    {
+                        <a href="@project.RepoUrl" target="_blank" rel="noopener noreferrer" class="system-link">
+                            @project.RepoLabel &nearr;
+                        </a>
+                    }
+                </article>
+            }
+
+            <!-- Grid Slot 6: DESCEND CTA -->
+            <div class="systems-descend-slot dive-reveal">
+                <a href="#contact" class="descend-btn descend-btn--lg" data-descend-target="#contact">
+                    <span>DESCEND</span>
+                    <span class="descend-tri">&#9660;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: 950m ABYSSAL TRENCH (GITHUB REPOS & CONTACT) -->
+<section id="contact" class="depth-section contact-section" data-zone-index="3">
+    <div class="container contact-columns">
+        <div class="contact-repos dive-reveal">
+            <span class="depth-marker">950m &middot; ABYSSAL TRENCH</span>
+            <h2 class="section-heading">GitHub Repositories</h2>
+            <p class="body-copy">Source repositories available for review.</p>
+
+            <div class="repo-stack">
+                @foreach (var repo in Model.GitHubRepos)
+                {
+                    <a href="@repo.Url" target="_blank" rel="noopener noreferrer" class="repo-row">
+                        <div class="repo-row-head">
+                            <strong>@repo.Name</strong>
+                            <span>&nearr;</span>
+                        </div>
+                        <p>@repo.Description</p>
+                    </a>
+                }
+            </div>
+        </div>
+
+        <div class="abyss-panel contact-form-panel dive-reveal">
+            <span class="depth-marker depth-marker--red">TRANSMIT</span>
+            <h3 class="contact-title">Send a Message</h3>
+
+            @if (!string.IsNullOrEmpty(Model.ContactSuccessMessage))
+            {
+                <div class="contact-success" role="status">
+                    @Model.ContactSuccessMessage
+                </div>
+            }
+
+            <form method="post" class="contact-form">
+                <div class="form-field">
+                    <label asp-for="Contact.Name">Name</label>
+                    <input asp-for="Contact.Name" class="abyss-input" placeholder="Your name" />
+                    <span asp-validation-for="Contact.Name" class="field-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label asp-for="Contact.Email">Email</label>
+                    <input asp-for="Contact.Email" class="abyss-input" placeholder="you@example.com" />
+                    <span asp-validation-for="Contact.Email" class="field-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label asp-for="Contact.Message">Message</label>
+                    <textarea asp-for="Contact.Message" rows="4" class="abyss-input" placeholder="Write your message..."></textarea>
+                    <span asp-validation-for="Contact.Message" class="field-error"></span>
+                </div>
+
+                <button type="submit" class="descend-btn">
+                    <span>SEND</span>
+                    <span class="descend-tri">&#9658;</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
