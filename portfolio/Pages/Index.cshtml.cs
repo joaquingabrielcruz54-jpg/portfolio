@@ -47,8 +47,8 @@ namespace portfolio.Pages
                 IconKey: "route",
                 TierBadge: "AUTONOMY",
                 DepthTag: "sink 740m",
-                RepoUrl: "https://github.com/joaquingabrielcruz54-jpg/Sentinel-Patrol-v10",
-                RepoLabel: "Sentinel-Patrol-v10"
+                RepoUrl: "https://github.com/joaquingabrielcruz54-jpg/luau-state-navigation-framework",
+                RepoLabel: "luau-state-navigation-framework"
             ),
             new(
                 PillTitle: "Sentinel Combat Telemetry Engine",
@@ -57,8 +57,8 @@ namespace portfolio.Pages
                 IconKey: "zap",
                 TierBadge: "RARE SYSTEM",
                 DepthTag: "sink 820m",
-                RepoUrl: "https://github.com/joaquingabrielcruz54-jpg/Sentinel-Patrol-v10",
-                RepoLabel: "Sentinel-Patrol-v10"
+                RepoUrl: "https://github.com/joaquingabrielcruz54-jpg/luau-state-navigation-framework",
+                RepoLabel: "luau-state-navigation-framework"
             ),
             new(
                 PillTitle: "Hit Attribution Logger & Ring Buffer",
@@ -75,9 +75,9 @@ namespace portfolio.Pages
         public IReadOnlyList<GitHubRepoLink> GitHubRepos { get; } =
         [
             new(
-                Name: "Sentinel-Patrol-v10",
-                Description: "Autonomous waypoint navigation and event-dispatch framework featuring camera-relative movement math, hysteresis locking, and strict resource lifecycle cleanup.",
-                Url: "https://github.com/joaquingabrielcruz54-jpg/Sentinel-Patrol-v10"
+                Name: "luau-state-navigation-framework",
+                Description: "Lifecycle-safe Luau state & navigation engine combining camera-relative waypoint pathfinding, hysteresis locking, and table-driven event dispatch (autowalk.txt).",
+                Url: "https://github.com/joaquingabrielcruz54-jpg/luau-state-navigation-framework"
             ),
             new(
                 Name: "event-attribution-telemetry-logger",
